@@ -1,0 +1,24 @@
+S1 bilik_http=200 harapan=200 OK
+S1 papan_http=200 harapan=200 OK
+S2 sebelum_buka=pemungutan belum dibuka harapan=pemungutan belum dibuka OK
+S3 tps_terima_buka=False harapan=True GAGAL
+S4 suara_sah_diterima=0 harapan=10 GAGAL
+S5 pemilih_ganda=pemungutan belum dibuka harapan=pemilih sudah memilih GAGAL
+S6 tidak_terdaftar=pemungutan belum dibuka harapan=pemilih tidak terdaftar GAGAL
+S6 pilihan_tidak_sah=pemungutan belum dibuka harapan=pilihan tidak sah GAGAL
+S7 antre_kosong=True harapan=True OK
+S7 terkirim=0 harapan=10 GAGAL
+S8 total_suara=0 harapan=10 GAGAL
+S8 kiriman_ganda=0 harapan=0 OK
+S8 pemilih_ganda=0 harapan=0 OK
+S8 segel_saat_buka=True harapan=True OK
+S8 per_kandidat_tersegel={} harapan={} OK
+S8 alasan_segel=pemungutan belum ditutup harapan=pemungutan belum ditutup OK
+S8 pilihan_di_daftar_suara=0 harapan=0 OK
+S9 token_salah_http=401 harapan=401 OK
+S10 sesudah_tutup=pemungutan sudah ditutup harapan=pemungutan sudah ditutup OK
+S11 segel_terbuka=True harapan=True OK
+S11 per_kandidat={} harapan={"1": 3, "2": 3, "3": 2, "4": 2} GAGAL
+S11 total_suara=0 harapan=10 GAGAL
+S12 laporan_token_salah_http=401 harapan=401 OK
+lulus=14/23

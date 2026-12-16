@@ -1,0 +1,108 @@
+{
+ "s05": {
+  "ulangan": [
+   {
+    "ulangan": 1,
+    "waktu_total_s": 28.9,
+    "throughput": 5.2,
+    "laju_terima": 24.3,
+    "p50": 12.53,
+    "p95": 21.13,
+    "maks": 22.65,
+    "ditolak": 0,
+    "disetor": 150,
+    "total_pusat": 150,
+    "kiriman_ganda": 0,
+    "pemilih_ganda": 0
+   },
+   {
+    "ulangan": 2,
+    "waktu_total_s": 28.8,
+    "throughput": 5.2,
+    "laju_terima": 38.6,
+    "p50": 12.31,
+    "p95": 23.04,
+    "maks": 24.74,
+    "ditolak": 0,
+    "disetor": 150,
+    "total_pusat": 150,
+    "kiriman_ganda": 0,
+    "pemilih_ganda": 0
+   },
+   {
+    "ulangan": 3,
+    "waktu_total_s": 27.7,
+    "throughput": 5.4,
+    "laju_terima": 40.6,
+    "p50": 12.3,
+    "p95": 22.93,
+    "maks": 23.87,
+    "ditolak": 0,
+    "disetor": 150,
+    "total_pusat": 150,
+    "kiriman_ganda": 0,
+    "pemilih_ganda": 0
+   }
+  ],
+  "rata_rata": {
+   "waktu_total_s": 28.47,
+   "throughput": 5.27,
+   "p50": 12.38,
+   "p95": 22.37,
+   "maks": 23.75
+  }
+ },
+ "s2": {
+  "ulangan": [
+   {
+    "ulangan": 1,
+    "waktu_total_s": 38.0,
+    "throughput": 3.9,
+    "laju_terima": 32.0,
+    "p50": 17.39,
+    "p95": 32.3,
+    "maks": 33.18,
+    "ditolak": 0,
+    "disetor": 150,
+    "total_pusat": 150,
+    "kiriman_ganda": 0,
+    "pemilih_ganda": 0
+   },
+   {
+    "ulangan": 2,
+    "waktu_total_s": 39.3,
+    "throughput": 3.8,
+    "laju_terima": 55.5,
+    "p50": 18.52,
+    "p95": 33.49,
+    "maks": 36.52,
+    "ditolak": 0,
+    "disetor": 150,
+    "total_pusat": 150,
+    "kiriman_ganda": 0,
+    "pemilih_ganda": 0
+   },
+   {
+    "ulangan": 3,
+    "waktu_total_s": 39.7,
+    "throughput": 3.8,
+    "laju_terima": 30.0,
+    "p50": 17.35,
+    "p95": 31.64,
+    "maks": 34.7,
+    "ditolak": 0,
+    "disetor": 150,
+    "total_pusat": 150,
+    "kiriman_ganda": 0,
+    "pemilih_ganda": 0
+   }
+  ],
+  "rata_rata": {
+   "waktu_total_s": 39.0,
+   "throughput": 3.83,
+   "p50": 17.75,
+   "p95": 32.48,
+   "maks": 34.8
+  }
+ }
+}

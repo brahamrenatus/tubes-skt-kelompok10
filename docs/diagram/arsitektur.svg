@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="740" viewBox="0 0 720 740" font-family="Times New Roman, Times, serif" font-size="17.5">
+<defs><marker id="p" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#333"/></marker><marker id="pb" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#1C7293"/></marker><marker id="po" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#B85E1A"/></marker></defs>
+<rect x="12" y="12" width="696" height="326" rx="10" fill="#EEF5FA" stroke="#1C7293" stroke-width="2"/>
+<rect x="12" y="450" width="696" height="278" rx="10" fill="#FDF3EA" stroke="#D9762B" stroke-width="2"/>
+<text x="26" y="42" font-weight="bold" font-size="19" fill="#1C7293">Laptop A — Edge / TPS (Host 1)</text>
+<text x="26" y="66" fill="#444">Docker Compose project voting-a</text>
+<rect x="330" y="26" width="170" height="56" rx="6" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="415" y="50" text-anchor="middle" font-weight="bold" fill="#111">Browser pemilih</text>
+<text x="415" y="71" text-anchor="middle" fill="#444">/bilik</text>
+<rect x="524" y="26" width="170" height="56" rx="6" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="609" y="50" text-anchor="middle" font-weight="bold" fill="#111">voter-sim</text>
+<text x="609" y="71" text-anchor="middle" fill="#444">simulator pemilih</text>
+<rect x="218" y="126" width="476" height="198" rx="8" fill="#fff" stroke="#1C7293" stroke-width="1.8"/>
+<text x="232" y="152" font-weight="bold" fill="#111">edge-api :8080 → 8000 (FastAPI)</text>
+<text x="232" y="178" fill="#111">app.py — validasi lokal (buka/tutup, pemilih TI001–TI150,</text>
+<text x="232" y="199" fill="#111">   kandidat 1–4, sekali memilih)</text>
+<text x="232" y="220" fill="#111">tps_db.py — SQLite /data/tps.db (antre/terkirim)</text>
+<text x="232" y="241" fill="#111">setor.py — penyetor latar + kirim.py (retry, token)</text>
+<text x="232" y="262" fill="#111">kirim.lapor_antrean — laporan sisa antrean</text>
+<text x="232" y="283" fill="#111">pengumuman.py — subscriber MQTT voting/pemungutan</text>
+<text x="232" y="304" fill="#111">lamport.py — Lamport clock, log edge-api.jsonl</text>
+<line x1="415.0" y1="82" x2="415.0" y2="124" stroke="#333" stroke-width="1.6" marker-end="url(#p)"/>
+<line x1="609.0" y1="82" x2="609.0" y2="124" stroke="#333" stroke-width="1.6" marker-end="url(#p)"/>
+<text x="407" y="110" text-anchor="end" fill="#333">POST /suara</text>
+<rect x="26" y="126" width="170" height="56" rx="6" fill="#fff" stroke="#777" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="111" y="150" text-anchor="middle" font-weight="bold" fill="#111">volume data-tps</text>
+<text x="111" y="171" text-anchor="middle" fill="#444">antrean persisten</text>
+<rect x="26" y="268" width="170" height="56" rx="6" fill="#fff" stroke="#777" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="111" y="302" text-anchor="middle" font-weight="bold" fill="#111">volume log-a</text>
+<line x1="196" y1="154.0" x2="218" y2="154.0" stroke="#777" stroke-dasharray="5 3"/>
+<line x1="196" y1="296.0" x2="218" y2="296.0" stroke="#777" stroke-dasharray="5 3"/>
+<text x="26" y="480" font-weight="bold" font-size="19" fill="#B85E1A">Laptop B — Cloud (Host 2)</text>
+<text x="26" y="504" fill="#444">Pusat rekap, Compose voting-b</text>
+<rect x="26" y="522" width="434" height="192" rx="8" fill="#fff" stroke="#D9762B" stroke-width="1.8"/>
+<text x="40" y="548" font-weight="bold" fill="#111">cloud-api :9090 → 8000 (FastAPI)</text>
+<text x="40" y="574" fill="#111">POST /suara — cek X-TPS-Token, simpan idempoten</text>
+<text x="40" y="595" fill="#111">   (request_id) di SQLite /data/pusat.db</text>
+<text x="40" y="616" fill="#111">POST /laporan-tps — laporan antrean TPS</text>
+<text x="40" y="637" fill="#111">GET /rekap, /papan — rekap + HASIL TERSEGEL</text>
+<text x="40" y="658" fill="#111">POST /pemungutan/{buka|tutup} — pengumuman</text>
+<text x="40" y="679" fill="#111">lamport.py — log cloud-api.jsonl</text>
+<rect x="524" y="522.0" width="170" height="56" rx="6" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="609" y="546" text-anchor="middle" font-weight="bold" fill="#111">mosquitto :1883</text>
+<text x="609" y="567" text-anchor="middle" fill="#444">broker MQTT</text>
+<rect x="524" y="590.0" width="170" height="56" rx="6" fill="#fff" stroke="#333" stroke-width="1.5"/>
+<text x="609" y="614" text-anchor="middle" font-weight="bold" fill="#111">Browser panitia</text>
+<text x="609" y="635" text-anchor="middle" fill="#444">/papan</text>
+<rect x="524" y="658.0" width="170" height="56" rx="6" fill="#fff" stroke="#777" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="609" y="682" text-anchor="middle" font-weight="bold" fill="#111">volume data-pusat</text>
+<text x="609" y="703" text-anchor="middle" fill="#444">+ volume log-b</text>
+<line x1="460" y1="550.0" x2="522" y2="550.0" stroke="#333" stroke-width="1.6" marker-end="url(#p)"/>
+<text x="492" y="543" text-anchor="middle" fill="#333">publish</text>
+<line x1="524" y1="618.0" x2="462" y2="618.0" stroke="#333" stroke-width="1.6" marker-end="url(#p)"/>
+<line x1="524" y1="686.0" x2="460" y2="686.0" stroke="#777" stroke-dasharray="5 3"/>
+<line x1="308" y1="324" x2="308" y2="520" stroke="#1C7293" stroke-width="2.2" marker-end="url(#pb)"/>
+<text x="298" y="378" text-anchor="end" font-weight="bold" fill="#1C7293">HTTP :9090</text>
+<text x="298" y="399" text-anchor="end" fill="#1C7293">/suara, /laporan-tps</text>
+<line x1="609.0" y1="522.0" x2="609.0" y2="326" stroke="#B85E1A" stroke-width="2.2" stroke-dasharray="7 4" marker-end="url(#po)"/>
+<text x="599" y="378" text-anchor="end" font-weight="bold" fill="#B85E1A">MQTT :1883 voting/pemungutan</text>
+<text x="599" y="399" text-anchor="end" fill="#B85E1A">(QoS 1, retain)</text>
+<text x="418" y="438" text-anchor="middle" font-style="italic" fill="#333">Jaringan antarhost: Tailscale</text>
+</svg>

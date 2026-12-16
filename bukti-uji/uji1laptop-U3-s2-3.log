@@ -1,0 +1,16 @@
+# U3 satu laptop, ulangan 3, 2026-12-06 06:18:51
+# proyek tubes-u3c-s2-3 + tubes-u3e-s2-3 (pusat dan TPS baru)
+# SETOR_TIAP_S=2 SETOR_MAKS=20
+# netem cloud-api eth0: qdisc netem 8013: root refcnt 2 limit 1000 delay 58ms seed 8841419282573813914
+Suara dikirim ke TPS         : 150
+Diterima TPS                 : 150
+Laju terima di TPS           : 30.0 suara/detik
+Semua sampai di pusat dalam  : 39.7 detik
+Throughput sampai pusat      : 3.8 suara/detik
+Suara dengan latensi terukur : 150
+Latensi simpan -> terkirim   : p50 17.35 s | p95 31.64 s | maks 34.70 s
+Masuk ke TPS                 : 150
+Ditolak di TPS               : 0
+Disetor ke pusat rekap       : 150
+Disaring di TPS              : 0.0% dari yang masuk
+# rekap pusat: {"pemungutan": "buka", "segel": true, "alasan_segel": "pemungutan belum ditutup", "laporan_tps": [{"tps_id": "tps-1", "antre": 0, "diterima": 150, "waktu": 1796509171810}], "total_suara": 150, "kiriman_ganda": 0, "pemilih_ganda": 0, "per_kandidat": {}, "per_tps": {"tps-1": 150}, "catatan": "Hasil tersegel: pemungutan belum ditutup."}

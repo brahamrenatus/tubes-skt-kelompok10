@@ -1,0 +1,8 @@
+# Override uji lokal untuk laptop-b bila drive project tidak dibagikan ke Docker
+# Desktop (bind mount mosquitto.conf gagal). Isi /mosquitto-no-auth.conf bawaan
+# image sama dengan laptop-b/mosquitto/mosquitto.conf: listener 1883, anonim.
+# Pemakaian: docker compose -p <nama> -f laptop-b/docker-compose.yml -f tests/compose.cloud-lokal.yml up -d --build
+services:
+  mosquitto:
+    volumes: !reset []
+    command: ["mosquitto", "-c", "/mosquitto-no-auth.conf"]

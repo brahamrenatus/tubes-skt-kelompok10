@@ -1,0 +1,22 @@
+[23:34:00] T1 tps_buka=True harapan=True OK
+[23:34:04] T1 antre_kosong=True harapan=True OK
+[23:34:04] T1 tps={"diterima": 25, "antre": 0, "terkirim": 25}
+[23:34:04] T1 pusat_total_suara=25
+[23:34:04] T1 segel=True harapan=True OK
+[23:34:04] T2 putus_mulai=23:34:04
+[23:34:12] T2 pusat_terjangkau=False
+[23:34:12] T2 suara_diterima_saat_putus=5 harapan=5 OK
+[23:34:17] T2 antre_saat_putus=5 harapan=5 OK
+[23:34:17] >>> PANITIA: tekan TUTUP di Papan Hasil Laptop B SEKARANG, lalu screenshot papan. Jaringan dipulihkan 90 detik lagi.
+[23:35:48] T3 putus_selesai=23:35:48
+[23:35:49] T3 pusat_pemungutan=tutup
+[23:35:49] T3 alasan_segel_segera_setelah_pulih=menunggu tps-1 belum melapor sesudah penutupan
+[23:36:42] T3 tps_terima_tutup=True harapan=True OK
+[23:36:42] T3 antre_kosong=True harapan=True OK
+[23:36:42] T3 segel_terbuka=True harapan=True OK
+[23:36:42] T3 tps={"diterima": 30, "antre": 0, "terkirim": 30}
+[23:36:42] T3 pusat_total_naik=5 harapan=5 OK
+[23:36:42] T3 kiriman_ganda=0 harapan=0 OK
+[23:36:42] T3 pemilih_ganda=0 harapan=0 OK
+[23:36:42] T3 per_kandidat={"1": 8, "2": 8, "3": 7, "4": 7}
+lulus=11/11

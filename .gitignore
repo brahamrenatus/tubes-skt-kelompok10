@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data lokal SQLite (data uji ada di volume Docker)
+*.db
+*.sqlite3
+
+# Secret lokal: yang di-commit hanya .env.example
+.env
+laptop-a/.env
+laptop-b/.env
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+

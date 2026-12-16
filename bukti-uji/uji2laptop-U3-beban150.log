@@ -1,0 +1,11 @@
+Suara dikirim ke TPS         : 150
+Diterima TPS                 : 150
+Laju terima di TPS           : 19.5 suara/detik
+Semua sampai di pusat dalam  : 49.7 detik
+Throughput sampai pusat      : 3.0 suara/detik
+Suara dengan latensi terukur : 150
+Latensi simpan -> terkirim   : p50 22.77 s | p95 38.53 s | maks 41.74 s
+Masuk ke TPS                 : 150
+Ditolak di TPS               : 0
+Disetor ke pusat rekap       : 150
+Disaring di TPS              : 0.0% dari yang masuk

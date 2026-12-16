@@ -1,0 +1,4 @@
+services:
+  edge-api:
+    environment:
+      SETOR_TIAP_S: "0.5"

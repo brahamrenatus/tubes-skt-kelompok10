@@ -1,0 +1,10 @@
+# Override untuk menjalankan Edge dan Cloud di satu laptop (uji lokal).
+# Pemakaian: docker compose -p <nama> -f laptop-a/docker-compose.yml -f tests/compose.edge-lokal.yml up -d --build edge-api
+# CLOUD_HOST di sini menimpa nilai dari laptop-a/.env, sehingga edge-api
+# menghubungi cloud-api (port 9090) dan mosquitto (port 1883) di laptop ini.
+services:
+  edge-api:
+    environment:
+      CLOUD_HOST: host.docker.internal
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
